@@ -5,12 +5,9 @@
 
 ## ⬇️ 다운로드 / Download
 
-**[➡️ 최신 버전 다운로드 (Releases)](../../releases/latest)**
+**CursorCast는 [cc.mano.ai.kr](https://cc.mano.ai.kr)에서 받으세요.** 맥(macOS 14+)·윈도우(10/11 64비트) 설치 파일은 cc.mano.ai.kr에서만 배포해요.
 
-| 플랫폼 | 파일 | 비고 |
-|--------|------|------|
-| 🍎 **macOS** (14.0+) | `CursorCast-1.0.dmg` | DMG 열고 Applications로 드래그 |
-| 🪟 **Windows** (10/11 64-bit) | `CursorCast-Windows-x64.zip` | 압축 풀고 `CursorCast.exe` 실행 (.NET 설치 불필요) |
+Download CursorCast at **https://cc.mano.ai.kr**.
 
 ## 설치 / Install
 
